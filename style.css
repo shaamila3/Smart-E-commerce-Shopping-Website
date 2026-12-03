@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #14213d;
+}
+
+header {
+  background: #14213d;
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header h2 { margin: 0; }
+header h2 span { color: #00c2b8; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+button, .shop-btn {
+  background: #00a6a6;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover, .shop-btn:hover { background: #087f8c; }
+
+.hero {
+  background: linear-gradient(120deg, #14213d, #2457a7);
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.hero h1 { font-size: 38px; }
+
+#products {
+  padding: 35px 6%;
+  text-align: center;
+}
+
+#search {
+  padding: 12px;
+  width: 80%;
+  max-width: 400px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.filters { margin: 20px; }
+.filters button { margin: 5px; background: #2457a7; }
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0002;
+}
+
+.product-art {
+  font-size: 55px;
+  background: #e8f0ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.product-card h3 { font-size: 17px; }
+.product-card .price { color: #2457a7; font-weight: bold; }
+.add { background: #14213d; }
+
+#about {
+  background: #dceaff;
+  padding: 35px;
+  text-align: center;
+  margin-top: 35px;
+}
+
+.cart-panel {
+  display: none;
+  position: fixed;
+  right: 0;
+  top: 0;
+  background: white;
+  width: 360px;
+  max-width: 92%;
+  height: 100%;
+  padding: 25px;
+  box-shadow: 0 0 15px #0005;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.cart-panel.open { display: block; }
+.cart-row { padding: 12px 0; border-bottom: 1px solid #ddd; }
+.remove { background: #d62828; margin-left: 5px; }
+.demo-note { color: #667085; font-size: 13px; }
+
+footer {
+  background: #14213d;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 30px;
+}
+
+@media (max-width: 800px) {
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 500px) {
+  .product-grid { grid-template-columns: 1fr; }
+  header { justify-content: center; }
+}
